@@ -39,5 +39,5 @@ The two zip files under `releases/` are the release archives. Download them dire
 
 | 文件 / File | SHA-256 |
 | --- | --- |
-| `releases/gaodian-chuangzuo-mac.zip` | `56d00697447e84c65cd45778ed786821e6af8d38118738e735973bf39a9025cf` |
-| `releases/gaodian-chuangzuo-windows.zip` | `037a89c49bf3c8b45ff298309592ed3c9e733e28a28f74682cbbc9beec324c98` |
+| `releases/gaodian-chuangzuo-mac.zip` | `684e5f461af9986f899bd6b6a82377c4c07dd33e8cb12824800e5e0dc8c91b96` |
+| `releases/gaodian-chuangzuo-windows.zip` | `05a13aedd922ef4899d8848583092f1449df0825352e94acce08eb5b7102fd97` |
