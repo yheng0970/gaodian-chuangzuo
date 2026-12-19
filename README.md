@@ -15,21 +15,21 @@
 
 1. 下载 [releases/gaodian-chuangzuo-mac.zip](releases/gaodian-chuangzuo-mac.zip)。
 2. 解压后打开其中的 `搞点创作.app`（可拖进「应用程序」）。
-3. 需要本机已安装 Node.js 18 或更高版本。首次打开若被系统拦截，在应用上右键选择「打开」。
+3. 需要本机已安装官方 Node.js 22.20+、24.5+ 或 26，且 OpenSSL 为 3.5.0 或更高。首次打开若被系统拦截，在应用上右键选择「打开」。
 
 1. Download [releases/gaodian-chuangzuo-mac.zip](releases/gaodian-chuangzuo-mac.zip).
 2. Unzip it and open `搞点创作.app` (you can move it into Applications).
-3. Node.js 18 or later is required. On first launch, if macOS blocks the app, right-click it and choose Open.
+3. Official Node.js 22.20+, 24.5+, or 26 is required, with OpenSSL 3.5.0 or later. On first launch, if macOS blocks the app, right-click it and choose Open.
 
 **Windows**
 
 1. 下载 [releases/gaodian-chuangzuo-windows.zip](releases/gaodian-chuangzuo-windows.zip)。
 2. 完整解压后，双击 `启动搞点创作.vbs`。它会在后台启动本地服务，并在浏览器打开 `http://localhost:3456`。
-3. 需要本机已安装 Node.js 18 或更高版本。
+3. 需要本机已安装官方 Node.js 22.20+、24.5+ 或 26，且 OpenSSL 为 3.5.0 或更高。
 
 1. Download [releases/gaodian-chuangzuo-windows.zip](releases/gaodian-chuangzuo-windows.zip).
 2. Unzip the whole archive, then double-click `启动搞点创作.vbs`. It starts a local server and opens `http://localhost:3456` in the browser.
-3. Node.js 18 or later is required.
+3. Official Node.js 22.20+, 24.5+, or 26 is required, with OpenSSL 3.5.0 or later.
 
 ## 关于这些文件 / About these archives
 
@@ -39,5 +39,5 @@ The two zip files under `releases/` are the release archives. Download them dire
 
 | 文件 / File | SHA-256 |
 | --- | --- |
-| `releases/gaodian-chuangzuo-mac.zip` | `684e5f461af9986f899bd6b6a82377c4c07dd33e8cb12824800e5e0dc8c91b96` |
-| `releases/gaodian-chuangzuo-windows.zip` | `05a13aedd922ef4899d8848583092f1449df0825352e94acce08eb5b7102fd97` |
+| `releases/gaodian-chuangzuo-mac.zip` | `99aa04369c5337ef53c0bfd2b0c947441f3a10c4e138d1b4e4ad57fd8534bfb8` |
+| `releases/gaodian-chuangzuo-windows.zip` | `968054059791186a447f85e866877861bea42f9f6eb4f72a4338946197c5cefb` |
