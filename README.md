@@ -4,6 +4,24 @@
 
 This repository is the 搞点创作 skill for WeChat public-account writing and visual design: it plans key visuals, layout, illustrations, motion, interaction, and preview from the article, and can add a draft when asked. It does not mass-send. Start with `SKILL.md`.
 
+## 安装 / Install
+
+下面的命令从本仓库安装「搞点创作」skill，包含 `SKILL.md`、`scripts/`、`references/` 和 `assets/`。
+
+```bash
+npx skills add yheng0970/gaodian-chuangzuo -g -y
+```
+
+The command above installs the 搞点创作 skill from this repository, including `SKILL.md`, `scripts/`, `references/`, and `assets/`.
+
+如果是在对话里让 agent 安装，而不是在终端执行命令，可以把下面这句话发给它：
+
+请安装「搞点创作」skill：https://github.com/yheng0970/gaodian-chuangzuo 。把仓库根目录的 SKILL.md、scripts/、references/、assets/ 完整装上，skill 名称用 gaodian-chuangzuo，不要漏掉附属文件。
+
+If you give the instruction to an agent in chat rather than in a terminal, send it this sentence:
+
+请安装「搞点创作」skill：https://github.com/yheng0970/gaodian-chuangzuo 。把仓库根目录的 SKILL.md、scripts/、references/、assets/ 完整装上，skill 名称用 gaodian-chuangzuo，不要漏掉附属文件。
+
 ## 目录 / Layout
 
 ```
